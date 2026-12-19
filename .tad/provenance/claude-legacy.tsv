@@ -1,4 +1,4 @@
-# schema=1 rows=2162
+# schema=1 rows=2168
 agents-md	0a3cb65892584600445f33c5ba7bd364e0cd20d1	-
 agents-md	14712afefb0ffb07c08f0ad917cfd3810806ec95	-
 agents-md	1d1cd72bbea0b974bce534b868e8cc4ba35c6a1d	-
@@ -48,6 +48,7 @@ agents-md	c5796df72a1b80f0a2b042410f6bba2150ff6343	-
 agents-md	c5cbb83e8bc14f4a3eb5583696bc9af1f1722eef	-
 agents-md	c89094c2e2c47816edd400acf84941853d898ada	-
 agents-md	cb4a4a0002d84c911ba235dad4894c2f706bd5e3	-
+agents-md	ce6fbc67e140dd747be5cc9f8d28504804ec4bf1	-
 agents-md	ceef321a6d9a863119dd10b8b3c96842bd3d9b89	-
 agents-md	d65b198acf96474eaf0ba966453e9f5647698c78	-
 agents-md	d887cfd0277ec220cb4f4ec5c6b7ce3039cf4014	-
@@ -419,6 +420,7 @@ skill	01314ecbd2e55745346f262a13fee6c434997e0c	web-testing/references/accessibil
 skill	0162d264634ed084203669fb5f4f1b583961fc00	hw-circuit-design/SKILL.md
 skill	017d332b9db57ab34a96dbec498cfa54244bce00	ai-voice-production/references/apple-silicon.md
 skill	0187f5f7a12425b51575e9f3047d713f7d871d36	alex/references/learn-path-protocol.md
+skill	01ea6d3dba73be14530ac600857ff45ab883e056	tad-help/SKILL.md
 skill	01f23ed9c1deaedaf457903a0245a735199a45e5	alex/references/conductor-dispatch-mode.md
 skill	020346ff612a7257bb6f35819550a333a8a41116	alex/references/publish-protocol.md
 skill	022941da4f0e459efb69191921b0b6fb04f86931	llm-observability/references/online-eval-drift-rules.md
@@ -1222,6 +1224,7 @@ skill	7850a3acf1d658315112d5e1907088a01e9d00e7	alex/references/acceptance-protoc
 skill	7864329f46b51884790959e1014836c3596de1b8	reading-companion/fixtures/make_fixture.py
 skill	787ba0f0440b169bad9163cd9acb19d42e5526f3	research-github/SKILL.md
 skill	78c3a751a66b215beaa60fdd529246f2024c9e32	hw-firmware/references/communication.md
+skill	78c8fa29b64421f763f4cab3c582b7bf872ee037	blake/SKILL.md
 skill	78e0691ec95bf1a9504aa7b292344292df10cc18	alex/references/project-context-update.md
 skill	7937aa61c4a7e0385db290f88c2576c451417707	alex/SKILL.md
 skill	7973941725314cb5796ad1c7dc9cb9119098235a	blake/SKILL.md
@@ -1568,6 +1571,7 @@ skill	aac96f435ffd44806da584f4326c7f3b4b7609ed	ai-voice-production/references/ch
 skill	aacc23c708463175e622db73e8871d5bab51d2a0	tad-help/SKILL.md
 skill	aaf28a1126db4e961101678f615d94a52a9a9b7d	agent-orchestration/references/human-in-the-loop.md
 skill	aafbac03d4cf9600239fbe59d0b33ab10fda1ed1	alex/references/design-protocol.md
+skill	ab25d32677b59debbf627a375b0172e6b8c76788	cora/SKILL.md
 skill	ab29b72f77da9a0b6b5fb55d29b317cc67c3c31a	academic-research/references/database-apis-life-sciences.md
 skill	ab5b34c95f6e36d819f0259ca8edc023edaa9405	hw-circuit-design/references/power-design.md
 skill	ab5ba8a51d55ad17a4ee554670e70d9866268e36	blake/SKILL.md
@@ -1739,6 +1743,7 @@ skill	c39afe7b2fea2acbc7eca313efde5978c97896f7	research-methodology/SKILL.md
 skill	c3c642fbaa500e5b5ef1df09406a478721c53c54	alex/SKILL.md
 skill	c45216489ba259505d1ad3561a58073274b6e63e	mobile-development/references/platform-features.md
 skill	c4530fac63410d8bcff1992ce14644bdcaff2a6b	ai-tool-integration/SKILL.md
+skill	c4a946f102c630d99bc9498c016ff1a0d3bac221	alex/SKILL.md
 skill	c4e78d5ff0ce4cfa224197c2d94e548aff0ca511	research-methodology/references/output.md
 skill	c4edf16bbe1e09099aa43a68b6067496c5f4e103	tad-scenario/SKILL.md
 skill	c58f1cfe1ded61fb1faab1959f267bee1dfed118	alex/references/intent-router-protocol.md
@@ -1865,6 +1870,7 @@ skill	d75485d21e31fbb54b3b105b2186e9c47c802efd	alex/SKILL.md
 skill	d77386718dcea8fa702bffd8d70d974d73b25a93	tad-help/SKILL.md
 skill	d7a9dfcb79f60cf25ef3f02b8c4f3f5304f85cdf	alex/SKILL.md
 skill	d7dc5e53b56291d5ffdcd465d52cb57f9de828b1	alex/SKILL.md
+skill	d7dc8a8fc5e6c70eca3cb14dc73e2c944b461b51	cora/references/conductor-protocol.md
 skill	d884ba4f6a3084a85987ce13a964a399208e3279	save-skill/SKILL.md
 skill	d914d3f9fd5cacdb15efa4c2db5cd9edbedb2d34	release-runbook/references/publish-ops.md
 skill	d9373af89be4814049094a827888c06bc53e7fb6	reading-companion/fixtures/plan.md
