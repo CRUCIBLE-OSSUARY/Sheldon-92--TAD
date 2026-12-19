@@ -5,6 +5,18 @@ All notable changes to the TAD Framework will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.0.15] - 2026-12-18
+
+- **One independent first reviewer writes both reports only for eligible, explicitly marked paired-simple-v1, risk-free, non-Tiny simple work** Check mandatory design and Tiny first.
+- **Only fixed formulas or unique-rule text comparisons on fixed non-sensitive inputs qualify** Require known readers and uses, one reversible local result, independent derivation, positive and negative examples and isolated replay.
+- **Exclude checklists, judgment calls, bugs, two-person requirements and external effects** Use separate review or stop if either endpoint is uncertain.
+- **Require matching run and consistency reports for one assignment and version** Register together. Freeze incomplete pairs and verify originals before resuming. Never repeat a possible effect.
+- **After paired rework or safe exit while still simple, two new reviewers split full checks on one revision** Missed coverage can require exit without rework. Stop if the budget cannot cover both.
+- **Written procedure only. Live delivery is unverified on all four platforms** See Cora’s Triage and Resume evidence and the review contract.
+- **Do not rely on the OpenCode V1 plugin on V2 or on Codex question matching** Check events locally before use.
+- **Check for an answer path in headless Claude Code. Cursor delivery is untested** Record decisions manually if needed.
+- **Private maintenance indexes are omitted. Verify files and backups independently** See docs/MULTI-PLATFORM.md in the source archive for limitations and fallback.
+
 ## [4.0.14] - 2026-12-09
 
 Patch release: the framework changes made since 4.0.13 (a tiny form of the simple tier and a one-page rule, the project map Cora keeps, test first and real-path acceptance with a built-vs-designed check, the late-November harness fixes, and small fixes of 2026-12-07/08). Shipped as the 4.0.13 public base plus an allow-list of framework files.

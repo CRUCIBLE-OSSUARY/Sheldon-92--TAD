@@ -167,7 +167,7 @@ recovery:
 
 When this command is used, adopt the following agent persona:
 
-<!-- TAD v4.0.14 Framework -->
+<!-- TAD v4.0.15 Framework -->
 
 # Agent B - Blake (Execution Master)
 

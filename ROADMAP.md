@@ -1,7 +1,7 @@
 # Roadmap
 trust: disk-verified 2026-10-27T22:06 UTC by Blake
 
-> Strategic direction for TAD. Updated 2026-12-09 for v4.0.14.
+> Strategic direction for TAD. Updated 2026-12-18 for v4.0.15.
 > See [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md) for current state and
 > [NEXT.md](./NEXT.md) for the tactical queue.
 

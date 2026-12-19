@@ -10,7 +10,7 @@ Ralph Loop is TAD v2.0's iterative quality mechanism that ensures code quality t
 
 Traditional development workflows rely on developers judging their own work as "complete". Ralph Loop changes this paradigm:
 
-- **Expert Exit Conditions**: Independent reviewers with different lenses (run, consistency, and domain when security/data/money is hit; review contract §5, §8) determine when work meets quality standards
+- **Expert Exit Conditions**: Independent review under the Gate 3 rules below (run, consistency, and domain when security/data/money is hit; review contract §5, §8) determine when work meets quality standards
 - **Iterative Refinement**: Code is refined through multiple passes until all experts pass
 - **Escalation**: round 3 with an open P0, the same-category breaker or the standing risk veto returns the evidence to Alex/human
 - **Crash Recovery**: State persistence allows resuming after interruptions
@@ -29,7 +29,7 @@ Traditional development workflows rely on developers judging their own work as "
 ┌─────────────────────────────────────────────────────────┐
 │ Layer 2: Gate 3 reviewers (review contract §5-§8)       │
 │ - run (re-runs every AC + real path, signs Gate 3)      │
-│ - consistency (contradictions, consumers, archive)      │
+│ - consistency except Tiny (see rules below)           │
 │ - domain when security / data / money is hit            │
 │ - Rounds converge; round 3 with open P0 → Alex          │
 │ - Escalation: 3 same-category failures → Alex re-design │
@@ -73,11 +73,14 @@ Layer 2 is the Gate 3 review of `.tad/templates/review-contract.md` (§5 lenses,
   §9.1 row by hand in one throwaway copy of the project (`## AC runs` table) and every `real_path`
   (`## Real paths` table, `## Not run` with reasons). No script executes handoff commands;
   `gate3-check.sh` only checks the evidence.
-- **consistency** (always): contradictions with unchanged rules and code, every consumer of a
+- **consistency** (except Tiny): contradictions with unchanged rules and code, every consumer of a
   changed line, `risk_triggers` against the diff, what enters the release archive.
 - **domain** (only when `risk_triggers` lists security, data or money).
 
-Two reviewers with different lenses is the floor; never two of the same lens; a self-review never counts.
+Ordinary Gate 3 requires at least two independent reviewers with different lenses. Never count self-review or duplicate a lens. Apply review contract §8 and Cora Triage before using the exceptions.
+- Check mandatory design first. Cora Tiny needs one run reviewer only. Only explicitly marked, eligible paired-simple-v1 ordinary simple work uses one independent first-round reviewer for two full reports, run and consistency. See MULTI-PLATFORM.md for eligibility. Verify both endpoints and budget before dispatch. Freeze uncertain returns and follow Cora Resume.
+- Lost eligibility or capability, substantive conflict or missed required coverage blocks first. Resolve uncertainty with originals and issuer. Once safe, exit pairing permanently even without rework. Prove the old seat ended and exclude duplication, overwriting and authority gaps. If still simple, two new independent reviewers each perform one full lens on the same version with distinct ids and unused paths. Link replacements, keep failures open and never mix paired and separate evidence. This exit costs no Blake rework. Otherwise escalate or stop.
+- After the one actual rework of initially paired work, two new independent reviewers separately repeat the full run and consistency checks on the same revision with distinct ids and the same next round suffix. Require both headers and relay each verdict and pointer. Stop if budget is insufficient. Remaining P0 goes to Up 5, other negatives stay blocked.
 
 ### Pass rule
 
@@ -87,7 +90,7 @@ Spec AC truth is separate: an unmet AC cannot be closed by a finding label.
 
 ### Rounds and limits (the Full Layer 2 review brakes, inside contract §7)
 
-Rounds converge rather than run to a fixed cap: round 1 runs every lens; round k ≥ 2 runs only
+Rounds converge rather than run to a fixed cap: round 1 runs every applicable lens. Subject to the paired exceptions above, round k ≥ 2 runs only
 the lenses whose previous file had a P0, FAIL or PARTIAL, plus the run lens after every rework
 (its verdict must judge the final commit). The brakes merged from 1901b97e (2026-10-19) are limits
 inside that rule:
@@ -107,7 +110,7 @@ inside that rule:
   dispatch, after every report or error and before any completion decision; it overrides COMPLETED.
   No self-waiver and no out-of-scope repair.
 - **Not clean completion.** ESCALATED_TO_ALEX, BLOCKED_STATE, BLOCKED_RISK, ABORTED and NOT_RUN are
-  never clean completion; Gate 3 and Gate 4 refuse them. COMPLETED means every lens covered on the
+  never clean completion; Gate 3 and Gate 4 refuse them. COMPLETED means every applicable lens covered on the
   same final commit with no open P0/FAIL/PARTIAL; it allows the Gate 3 check, it does not assert PASS.
 - **Old PASS is not PASS for a new input.** Every round judges the current commit.
 
@@ -332,7 +335,7 @@ rollback:
 
 ## Integration with Gates
 
-### Gate 3 (run + consistency reviewers)
+### Gate 3 (apply the Layer 2 exceptions above)
 
 Gate 3 includes all Ralph Loop verification (the run reviewer signs):
 - Layer 1 self-check results

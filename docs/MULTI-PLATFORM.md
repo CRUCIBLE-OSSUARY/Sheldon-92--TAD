@@ -1,6 +1,22 @@
 # TAD Multi-Platform Runtime Guide
 
-**Version**: 4.0.14 (Claude Code, Codex, OpenCode and Cursor are install targets)
+**Version**: 4.0.15 (Claude Code, Codex, OpenCode and Cursor are install targets)
+
+### Review limits for 4.0.15
+
+- **One independent first reviewer writes both reports only for eligible, explicitly marked paired-simple-v1, risk-free, non-Tiny simple work** Check mandatory design and Tiny first.
+- **Only fixed formulas or unique-rule text comparisons on fixed non-sensitive inputs qualify** Require known readers and uses, one reversible local result, independent derivation, positive and negative examples and isolated replay.
+- **Exclude checklists, judgment calls, bugs, two-person requirements and external effects** Use separate review or stop if either endpoint is uncertain.
+- **Require matching run and consistency reports for one assignment and version** Register together. Freeze incomplete pairs and verify originals before resuming. Never repeat a possible effect.
+- **After paired rework or safe exit while still simple, two new reviewers split full checks on one revision** Missed coverage can require exit without rework. Stop if the budget cannot cover both.
+- **Written procedure only. Live delivery is unverified on all four platforms** See Cora’s Triage and Resume evidence and the review contract.
+- **Do not rely on the OpenCode V1 plugin on V2 or on Codex question matching** Check events locally before use.
+- **Check for an answer path in headless Claude Code. Cursor delivery is untested** Record decisions manually if needed.
+- **Private maintenance indexes are omitted. Verify files and backups independently** See docs/MULTI-PLATFORM.md in the source archive for limitations and fallback.
+
+Treat older examples and platform tables below as historical evidence only. Recheck both endpoints at planning, dispatch, receipt and recovery. Without verified support use separate reviewers before dispatch or stop. Freeze unresolved returns. For exit conditions including missed coverage without rework see RALPH-LOOP.md. Retry the entire pair only once in the same round after proving the attempt ended, both reports were never produced and no effect or duplication is possible.
+
+The bundled OpenCode plugin uses the V1 hook shape. Leave it disabled on V2. Codex's exact ask_user_question matcher misses the literal request_user_input. A post-event hook alone cannot supply a headless Claude Code answer. Verify a permission host or a pre-event answer path first. Cursor has no current delivery evidence here. If a question cannot be captured, present numbered options in text and record the reply manually. Stop when an answer is required. The public archive omits the private session-state index, so a maintenance check can fail. Compare the version and ledger entries with the source and test backup restoration on a copy.
 
 TAD runs on **Claude Code, Codex, OpenCode, and Cursor as supported install targets**, with a shared protocol.
 On each of them you can start with Cora (`/cora`, or `$cora` on Codex; not yet run on Cursor and OpenCode): she is the conductor you talk to, and she dispatches Alex, Blake and reviewers as subagents; `/alex` and `/blake` still work directly. What has been run for Cora on each harness is in the section "Cora on each harness" below; the table below covers the hooks and the rest of the framework.
@@ -328,4 +344,4 @@ Moved here on 2026-11-30 from the `## Known Gaps (OpenCode / Cursor)` section of
 
 ---
 
-*TAD v4.0.14 — one skill tree (`.agents/skills/`), four install targets, per-harness evidence in the status table.*
+*TAD v4.0.15 — one skill tree (`.agents/skills/`), four install targets, per-harness evidence in the status table.*

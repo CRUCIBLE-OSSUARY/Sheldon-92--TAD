@@ -2,6 +2,9 @@
 
 **适用版本**: TAD v3.0.0+ | Codex CLI 0.146+
 
+
+> For 4.0.15 review and platform limits, read the Review limits section in MULTI-PLATFORM.md before using the examples. Paired delivery is unverified. Use separate review or stop when unsure.
+
 ---
 
 ## 这是什么
@@ -55,7 +58,7 @@ npx github:Sheldon-92/TAD
 ### 验证安装
 
 ```bash
-cat .tad/version.txt                    # 应显示 4.0.14
+cat .tad/version.txt                    # 应显示 4.0.15
 ls .agents/skills/ | head -5            # 应看到 alex/ blake/ 等目录
 test -f .codex/hooks.json && echo OK    # 应显示 OK
 test -f .tad/hooks/lib/migration-engine.sh && echo OK  # Migration 引擎
@@ -92,7 +95,7 @@ Alex: "Handoff 已准备好，请切换到 Blake 执行。"
 你: 执行登录功能的 handoff
 
 Blake: [读取 handoff，实现代码]
-Blake: [Layer 1 自检，然后 Gate 3 reviewers（run + consistency）审查]
+Blake: [Layer 1 自检，然后 Gate 3 reviewers（常规 run + consistency，例外见 RALPH-LOOP.md）审查]
 Blake: [生成完工报告]
 
 你: $alex
@@ -171,7 +174,7 @@ TAD 有 4 个质量门（Gate），确保每一步都有人检查：
 ```
 Gate 1: 需求清晰吗？         ← Alex 负责
 Gate 2: 设计完整吗？         ← Alex 负责（含专家审查）
-Gate 3: 实现过关吗？         ← run reviewer 签（Blake 准备；run + consistency reviewers）
+Gate 3: 实现过关吗？         ← run reviewer 签（Blake 准备；normally run + consistency reviewers, see RALPH-LOOP.md for Tiny and paired-simple-v1）
 Gate 4: 真实使用验收了吗？   ← acceptor 做（没参与；人类只收 verdict + 证据）
 ```
 
